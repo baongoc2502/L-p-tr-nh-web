@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; }
+.student-card { border: 1px solid #ddd; padding: 18px; margin: 18px 0; border-radius: 6px; }
+.student-card h3 { margin: 0 0 8px; }
+.student-card .details { margin-top: 12px; }
